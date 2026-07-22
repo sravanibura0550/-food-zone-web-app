@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodZone Ultra Premium — Fast, Fresh & Delicious</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- ===================== PROGRESS BAR ===================== -->
+<div id="progressBar"></div>
+
+<!-- ===================== BACK TO TOP ===================== -->
+<button id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ===================== NAVBAR ===================== -->
+<header id="navbar">
+  <nav class="navbar">
+    <a class="logo" href="#">
+      <span class="logo-icon">🍔</span>
+      <span>FoodZone</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li class="mega-parent">
+        <a href="#categories" class="nav-link">
+          Categories <i class="fa-solid fa-angle-down caret"></i>
+        </a>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4><span>🍕</span> Pizza</h4>
+            <ul>
+              <li>Margherita</li><li>Farm House</li><li>Pepperoni</li>
+              <li>Veg Cheese</li><li>Chicken Pizza</li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <h4><span>🍔</span> Burgers</h4>
+            <ul>
+              <li>Chicken Burger</li><li>Veg Burger</li><li>Double Patty</li>
+              <li>Cheese Burger</li><li>Spicy Burger</li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <h4><span>🍗</span> Chicken</h4>
+            <ul>
+              <li>Chicken Wings</li><li>Chicken Popcorn</li><li>Chicken Fry</li>
+              <li>Chicken Roll</li><li>Chicken Bucket</li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <h4><span>🍜</span> More</h4>
+            <ul>
+              <li>Biryani</li><li>Noodles</li><li>Desserts</li>
+              <li>Shawarma</li><li>Ice Cream</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li><a href="#restaurants" class="nav-link">Restaurants</a></li>
+      <li><a href="#offers" class="nav-link">Offers</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="login-btn" onclick="window.location.href='login.html'">
+    <i class="fa-solid fa-user"></i> Login
+</button>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===================== HERO SECTION ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80" alt="Food Background" class="hero-bg-img">
+    <div class="hero-overlay"></div>
+    <div class="hero-noise"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge reveal-up">
+      <span class="badge-dot"></span>
+      🚚 Fast Delivery Across City
+    </div>
+    <h1 class="hero-title reveal-up">
+      <span class="line">Delicious Food</span>
+      <span class="line gradient-text">Delivered</span>
+      <span class="line">In Minutes</span>
+    </h1>
+    <p class="hero-sub reveal-up">
+      Order from your favorite restaurants with exciting discounts<br>and lightning-fast delivery right to your door.
+    </p>
+
+    <div class="hero-search reveal-up">
+      <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+      <input type="text" id="searchInput" placeholder="Search food, restaurant, category...">
+      <button id="searchBtn" class="search-submit">Search</button>
+    </div>
+
+    <div class="hero-buttons reveal-up">
+      <button class="btn-primary" id="orderNowBtn">
+        <i class="fa-solid fa-bolt"></i> Order Now
+      </button>
+      <button class="btn-secondary" id="exploreBtn">
+        Explore Menu <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <div class="hero-stats reveal-up">
+      <div class="hstat"><strong>500+</strong><span>Restaurants</span></div>
+      <div class="hstat-divider"></div>
+      <div class="hstat"><strong>50K+</strong><span>Happy Customers</span></div>
+      <div class="hstat-divider"></div>
+      <div class="hstat"><strong>4.9 ⭐</strong><span>Rating</span></div>
+    </div>
+  </div>
+
+  <div class="floating-card card1 reveal-float">🍕 1000+ Pizza Orders</div>
+  <div class="floating-card card2 reveal-float">🍔 Trending Burger</div>
+  <div class="floating-card card3 reveal-float">⭐ 4.9 Rating</div>
+  <div class="floating-card card4 reveal-float">🚚 30 Min Delivery</div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- ===================== PROMO BANNERS ===================== -->
+<section class="promo-banners">
+  <div class="promo-card promo1">
+    <div class="promo-emoji">🍕</div>
+    <h3>Pizza Festival</h3>
+    <p class="promo-off">Flat 40% OFF</p>
+    <button class="promo-btn">Grab Deal</button>
+  </div>
+  <div class="promo-card promo2">
+    <div class="promo-emoji">🍔</div>
+    <h3>Burger Mania</h3>
+    <p class="promo-off">Buy 1 Get 1 FREE</p>
+    <button class="promo-btn">Grab Deal</button>
+  </div>
+  <div class="promo-card promo3">
+    <div class="promo-emoji">🍗</div>
+    <h3>Chicken Bucket</h3>
+    <p class="promo-off">Free Delivery</p>
+    <button class="promo-btn">Grab Deal</button>
+  </div>
+</section>
+
+<!-- ===================== STATS SECTION ===================== -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card reveal-card">
+        <div class="stat-icon">🏪</div>
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Restaurants</p>
+      </div>
+      <div class="stat-card reveal-card">
+        <div class="stat-icon">😊</div>
+        <h2 class="counter" data-target="50000">0</h2>
+        <p>Happy Customers</p>
+      </div>
+      <div class="stat-card reveal-card">
+        <div class="stat-icon">📦</div>
+        <h2 class="counter" data-target="1000000">0</h2>
+        <p>Orders Delivered</p>
+      </div>
+      <div class="stat-card reveal-card">
+        <div class="stat-icon">🕐</div>
+        <h2 class="stat-special">24/7</h2>
+        <p>Customer Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOD CATEGORIES ===================== -->
+<section id="categories" class="categories-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Browse</span>
+      <h2>Food Categories</h2>
+      <p>Choose your favorite category and explore hundreds of dishes</p>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card reveal-card" data-category="pizza">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🍕</div>
+        <h3>Pizza</h3>
+        <p>25+ Varieties Available</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="burger">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🍔</div>
+        <h3>Burgers</h3>
+        <p>15+ Premium Burgers</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="chicken">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🍗</div>
+        <h3>Chicken</h3>
+        <p>Hot & Crispy Chicken</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="noodles">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🍜</div>
+        <h3>Noodles</h3>
+        <p>Chinese Special Menu</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="salad">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🥗</div>
+        <h3>Salads</h3>
+        <p>Healthy Fresh Salads</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="desserts">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🍰</div>
+        <h3>Desserts</h3>
+        <p>Sweet Treats Everyday</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="biryani">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🍛</div>
+        <h3>Biryani</h3>
+        <p>Authentic Dum Biryani</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="category-card reveal-card" data-category="shawarma">
+        <div class="cat-glow"></div>
+        <div class="category-icon">🌯</div>
+        <h3>Shawarma</h3>
+        <p>Loaded Arabian Rolls</p>
+        <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRENDING FOODS ===================== -->
+<section class="trending-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">This Week</span>
+      <h2>🔥 Trending Foods</h2>
+      <p>Most ordered foods loved by thousands of customers</p>
+    </div>
+    <div class="food-grid" id="foodGrid">
+
+      <div class="food-card reveal-card" data-cat="burger">
+        <div class="food-badge">Best Seller</div>
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Double Cheese Burger" loading="lazy">
+          <div class="food-overlay"><i class="fa-solid fa-eye"></i></div>
+        </div>
+        <div class="food-info">
+          <div class="food-meta"><span class="food-time">⏱ 20 min</span><span class="food-rating">⭐ 4.9</span></div>
+          <h3>Double Cheese Burger</h3>
+          <p class="food-desc">Loaded with double cheese and crispy golden patty.</p>
+          <div class="food-bottom">
+            <span class="price">₹199</span>
+            <button class="add-cart" data-name="Double Cheese Burger" data-price="199">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card reveal-card" data-cat="pizza">
+        <div class="food-badge hot">Hot 🔥</div>
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="Italian Pizza" loading="lazy">
+          <div class="food-overlay"><i class="fa-solid fa-eye"></i></div>
+        </div>
+        <div class="food-info">
+          <div class="food-meta"><span class="food-time">⏱ 25 min</span><span class="food-rating">⭐ 4.8</span></div>
+          <h3>Italian Pizza</h3>
+          <p class="food-desc">Fresh toppings and stretchy mozzarella cheese.</p>
+          <div class="food-bottom">
+            <span class="price">₹299</span>
+            <button class="add-cart" data-name="Italian Pizza" data-price="299">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card reveal-card" data-cat="biryani">
+        <div class="food-badge popular">Popular</div>
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600&q=80" alt="Chicken Biryani" loading="lazy">
+          <div class="food-overlay"><i class="fa-solid fa-eye"></i></div>
+        </div>
+        <div class="food-info">
+          <div class="food-meta"><span class="food-time">⏱ 35 min</span><span class="food-rating">⭐ 4.9</span></div>
+          <h3>Chicken Biryani</h3>
+          <p class="food-desc">Authentic slow-cooked dum style biryani.</p>
+          <div class="food-bottom">
+            <span class="price">₹249</span>
+            <button class="add-cart" data-name="Chicken Biryani" data-price="249">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card reveal-card" data-cat="shawarma">
+        <div class="food-badge new">New ✨</div>
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1612392062798-7f3bcb4f8f0e?w=600&q=80" alt="Chicken Shawarma" loading="lazy">
+          <div class="food-overlay"><i class="fa-solid fa-eye"></i></div>
+        </div>
+        <div class="food-info">
+          <div class="food-meta"><span class="food-time">⏱ 15 min</span><span class="food-rating">⭐ 4.7</span></div>
+          <h3>Chicken Shawarma</h3>
+          <p class="food-desc">Middle Eastern flavor with garlic sauce special.</p>
+          <div class="food-bottom">
+            <span class="price">₹179</span>
+            <button class="add-cart" data-name="Chicken Shawarma" data-price="179">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card reveal-card" data-cat="chicken">
+        <div class="food-badge">Crispy</div>
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80" alt="Crispy Wings" loading="lazy">
+          <div class="food-overlay"><i class="fa-solid fa-eye"></i></div>
+        </div>
+        <div class="food-info">
+          <div class="food-meta"><span class="food-time">⏱ 20 min</span><span class="food-rating">⭐ 4.8</span></div>
+          <h3>Crispy Chicken Wings</h3>
+          <p class="food-desc">Buffalo-style wings with smoky dipping sauce.</p>
+          <div class="food-bottom">
+            <span class="price">₹229</span>
+            <button class="add-cart" data-name="Crispy Chicken Wings" data-price="229">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="food-card reveal-card" data-cat="desserts">
+        <div class="food-badge sweet">Sweet 🍰</div>
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80" alt="Chocolate Cake" loading="lazy">
+          <div class="food-overlay"><i class="fa-solid fa-eye"></i></div>
+        </div>
+        <div class="food-info">
+          <div class="food-meta"><span class="food-time">⏱ 10 min</span><span class="food-rating">⭐ 4.9</span></div>
+          <h3>Chocolate Lava Cake</h3>
+          <p class="food-desc">Warm molten chocolate cake with ice cream.</p>
+          <div class="food-bottom">
+            <span class="price">₹149</span>
+            <button class="add-cart" data-name="Chocolate Lava Cake" data-price="149">
+              <i class="fa-solid fa-cart-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOD FILTER ===================== -->
+<section class="food-filter-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Explore</span>
+      <h2>🍽 Full Menu</h2>
+      <p>Filter by category and find exactly what you crave</p>
+    </div>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pizza">🍕 Pizza</button>
+      <button class="filter-btn" data-filter="burger">🍔 Burger</button>
+      <button class="filter-btn" data-filter="biryani">🍛 Biryani</button>
+      <button class="filter-btn" data-filter="chicken">🍗 Chicken</button>
+      <button class="filter-btn" data-filter="desserts">🍰 Desserts</button>
+      <button class="filter-btn" data-filter="shawarma">🌯 Shawarma</button>
+    </div>
+    <p class="filter-empty" id="filterEmpty" style="display:none;">No items found for this category.</p>
+  </div>
+</section>
+
+<!-- ===================== RESTAURANTS ===================== -->
+<section id="restaurants" class="restaurants-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Near You</span>
+      <h2>🏆 Top Restaurants</h2>
+      <p>Discover popular restaurants delivering near you</p>
+    </div>
+    <div class="restaurant-grid">
+
+      <div class="restaurant-card reveal-card">
+        <div class="rest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Burger House" loading="lazy">
+          <div class="rest-badge">Open Now</div>
+        </div>
+        <div class="restaurant-content">
+          <h3>Burger House</h3>
+          <div class="rest-meta">
+            <span>⭐ 4.9</span>
+            <span>⏱ 20–30 min</span>
+            <span>🛵 Free Delivery</span>
+          </div>
+          <p>Best burgers in town with premium ingredients.</p>
+          <button class="view-menu-btn" data-name="Burger House">View Menu <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="restaurant-card reveal-card">
+        <div class="rest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&q=80" alt="Pizza Corner" loading="lazy">
+          <div class="rest-badge">Trending</div>
+        </div>
+        <div class="restaurant-content">
+          <h3>Pizza Corner</h3>
+          <div class="rest-meta">
+            <span>⭐ 4.8</span>
+            <span>⏱ 25–35 min</span>
+            <span>🛵 ₹30 Delivery</span>
+          </div>
+          <p>Authentic Italian pizzas baked in stone ovens.</p>
+          <button class="view-menu-btn" data-name="Pizza Corner">View Menu <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="restaurant-card reveal-card">
+        <div class="rest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Biryani Hub" loading="lazy">
+          <div class="rest-badge">Top Rated</div>
+        </div>
+        <div class="restaurant-content">
+          <h3>Biryani Hub</h3>
+          <div class="rest-meta">
+            <span>⭐ 4.9</span>
+            <span>⏱ 15–25 min</span>
+            <span>🛵 Free Delivery</span>
+          </div>
+          <p>Slow-cooked dum biryani made with love.</p>
+          <button class="view-menu-btn" data-name="Biryani Hub">View Menu <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="restaurant-card reveal-card">
+        <div class="rest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Food Kingdom" loading="lazy">
+          <div class="rest-badge">Multi-Cuisine</div>
+        </div>
+        <div class="restaurant-content">
+          <h3>Food Kingdom</h3>
+          <div class="rest-meta">
+            <span>⭐ 4.7</span>
+            <span>⏱ 20–40 min</span>
+            <span>🛵 ₹20 Delivery</span>
+          </div>
+          <p>Wide variety of multi-cuisine dishes daily.</p>
+          <button class="view-menu-btn" data-name="Food Kingdom">View Menu <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SPECIAL OFFERS ===================== -->
+<section id="offers" class="offers-section">
+  <div class="offers-bg"></div>
+  <div class="container">
+    <div class="section-header dark-header">
+      <span class="section-tag light-tag">Limited Time</span>
+      <h2>🎉 Exclusive Offers</h2>
+      <p>Save more on every order with our handpicked deals</p>
+    </div>
+    <div class="offers-grid">
+      <div class="offer-card reveal-card">
+        <div class="offer-icon">🏷</div>
+        <h3>40% OFF</h3>
+        <p>Use Code <strong>FOOD40</strong></p>
+        <p class="offer-sub">Valid on all orders above ₹199</p>
+        <button class="offer-btn claim-offer">Claim Offer</button>
+      </div>
+      <div class="offer-card offer-featured reveal-card">
+        <div class="offer-crown">👑 Best Deal</div>
+        <div class="offer-icon">🛵</div>
+        <h3>FREE DELIVERY</h3>
+        <p>Orders Above <strong>₹299</strong></p>
+        <p class="offer-sub">No promo code needed</p>
+        <button class="offer-btn claim-offer">Get Now</button>
+      </div>
+      <div class="offer-card reveal-card">
+        <div class="offer-icon">🎁</div>
+        <h3>BUY 1 GET 1</h3>
+        <p>Selected <strong>Pizzas</strong> Only</p>
+        <p class="offer-sub">Available on weekends</p>
+        <button class="offer-btn claim-offer">Explore</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ORDER TRACKING ===================== -->
+<section class="tracking-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Live</span>
+      <h2>🚚 Order Tracking</h2>
+      <p>Track your order in real-time from kitchen to doorstep</p>
+    </div>
+    <div class="tracking-wrap">
+      <div class="tracking-card">
+        <div class="tracking-step active" id="step1">
+          <div class="step-icon">🛒</div>
+          <div class="step-label"><h4>Order Placed</h4><small>Just now</small></div>
+        </div>
+        <div class="tracking-line" id="line1"><div class="line-fill"></div></div>
+        <div class="tracking-step active" id="step2">
+          <div class="step-icon">👨‍🍳</div>
+          <div class="step-label"><h4>Preparing</h4><small>~10 min</small></div>
+        </div>
+        <div class="tracking-line" id="line2"><div class="line-fill"></div></div>
+        <div class="tracking-step" id="step3">
+          <div class="step-icon">🚚</div>
+          <div class="step-label"><h4>On The Way</h4><small>~15 min</small></div>
+        </div>
+        <div class="tracking-line" id="line3"><div class="line-fill"></div></div>
+        <div class="tracking-step" id="step4">
+          <div class="step-icon">🏠</div>
+          <div class="step-label"><h4>Delivered</h4><small>~30 min</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Reviews</span>
+      <h2>❤️ What Customers Say</h2>
+      <p>Real reviews from thousands of happy customers</p>
+    </div>
+    <div class="testimonial-grid" id="testimonialGrid">
+      <div class="testimonial-card reveal-card active-test">
+        <div class="test-quote">"</div>
+        <p>"Food arrived hot and fresh. Best delivery experience I've ever had!"</p>
+        <div class="test-footer">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sarah Johnson">
+          <div><h4>Sarah Johnson</h4><span class="stars">⭐⭐⭐⭐⭐</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal-card">
+        <div class="test-quote">"</div>
+        <p>"Best food ordering website I have ever used. Super fast and reliable."</p>
+        <div class="test-footer">
+          <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="David Smith">
+          <div><h4>David Smith</h4><span class="stars">⭐⭐⭐⭐⭐</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal-card">
+        <div class="test-quote">"</div>
+        <p>"Beautiful interface and super fast delivery every single time."</p>
+        <div class="test-footer">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Emily Rose">
+          <div><h4>Emily Rose</h4><span class="stars">⭐⭐⭐⭐⭐</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MOBILE APP SECTION ===================== -->
+<section class="app-section">
+  <div class="container">
+    <div class="app-grid">
+      <div class="app-left reveal-card">
+        <span class="section-tag">Get The App</span>
+        <h2>Download FoodZone App</h2>
+        <p>Order food anytime, anywhere with our lightning-fast mobile application. Exclusive app-only deals every day!</p>
+        <ul class="app-features">
+          <li><i class="fa-solid fa-check"></i> Track order in real-time</li>
+          <li><i class="fa-solid fa-check"></i> Exclusive app deals</li>
+          <li><i class="fa-solid fa-check"></i> Save delivery addresses</li>
+        </ul>
+        <div class="store-buttons">
+          <button class="store-btn app-download-btn">
+            <i class="fa-brands fa-google-play"></i>
+            <span><small>Get it on</small>Google Play</span>
+          </button>
+          <button class="store-btn app-download-btn">
+            <i class="fa-brands fa-apple"></i>
+            <span><small>Download on the</small>App Store</span>
+          </button>
+        </div>
+      </div>
+      <div class="app-right reveal-card">
+        <div class="app-phone-wrap">
+          <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" alt="FoodZone App" class="app-phone-img">
+          <div class="app-glow"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Help</span>
+      <h2>❓ Frequently Asked Questions</h2>
+      <p>Everything you need to know about FoodZone</p>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item reveal-card">
+        <div class="faq-question">
+          <span>How long does delivery take?</span>
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">Usually 20–40 minutes depending on your location and restaurant. You can track your order live.</div>
+      </div>
+      <div class="faq-item reveal-card">
+        <div class="faq-question">
+          <span>Can I cancel my order?</span>
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">Yes, you can cancel before the restaurant starts preparing your order. Go to My Orders and select Cancel.</div>
+      </div>
+      <div class="faq-item reveal-card">
+        <div class="faq-question">
+          <span>Do you offer refunds?</span>
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">Yes, refunds are processed within 3–5 business days according to our refund policy.</div>
+      </div>
+      <div class="faq-item reveal-card">
+        <div class="faq-question">
+          <span>Is there a minimum order value?</span>
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">Minimum order value is ₹99. Free delivery on orders above ₹299.</div>
+      </div>
+      <div class="faq-item reveal-card">
+        <div class="faq-question">
+          <span>How do I apply promo codes?</span>
+          <i class="fa-solid fa-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">Enter your promo code at checkout under "Apply Coupon" before placing the order.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NEWSLETTER ===================== -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-box reveal-card">
+      <div class="newsletter-content">
+        <div class="nl-icon">📩</div>
+        <h2>Subscribe For Exclusive Offers</h2>
+        <p>Get the latest deals, new restaurant launches and food updates right to your inbox.</p>
+        <div class="newsletter-form">
+          <input type="email" id="emailInput" placeholder="Enter your email address...">
+          <button id="subscribeBtn">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+      <div class="nl-decoration">
+        <span>🍕</span><span>🍔</span><span>🍗</span><span>🍜</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PARTNERS ===================== -->
+<section class="partners-section">
+  <div class="container">
+    <h2 class="partners-title">Trusted By Top Brands</h2>
+    <div class="partners-track">
+      <div class="partners-list">
+        <div class="partner-item">🍕 Pizza Hut</div>
+        <div class="partner-item">🍔 Burger King</div>
+        <div class="partner-item">🍗 KFC</div>
+        <div class="partner-item">☕ Starbucks</div>
+        <div class="partner-item">🥘 Biryani House</div>
+        <div class="partner-item">🌮 Taco Bell</div>
+        <div class="partner-item">🥪 Subway</div>
+        <div class="partner-item">🍣 Sushi World</div>
+        <!-- Duplicate for seamless loop -->
+        <div class="partner-item">🍕 Pizza Hut</div>
+        <div class="partner-item">🍔 Burger King</div>
+        <div class="partner-item">🍗 KFC</div>
+        <div class="partner-item">☕ Starbucks</div>
+        <div class="partner-item">🥘 Biryani House</div>
+        <div class="partner-item">🌮 Taco Bell</div>
+        <div class="partner-item">🥪 Subway</div>
+        <div class="partner-item">🍣 Sushi World</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CART SIDEBAR ===================== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h2>🛒 Your Cart</h2>
+    <button class="close-cart" id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-body">
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty-icon">🛒</div>
+        <h3>Your cart is empty</h3>
+        <p>Add some delicious food!</p>
+      </div>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none;">
+    <div class="cart-summary">
+      <div class="cart-row"><span>Subtotal</span><span id="cartSubtotal">₹0</span></div>
+      <div class="cart-row"><span>Delivery</span><span class="free">FREE</span></div>
+      <div class="cart-row total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    </div>
+    <button class="checkout-btn" id="checkoutBtn">
+      <i class="fa-solid fa-lock"></i> Proceed to Checkout
+    </button>
+    <button class="clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+  </div>
+</div>
+
+<!-- ===================== FLOATING CART ===================== -->
+<div class="floating-cart" id="floatingCart">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span class="cart-count" id="cartCount">0</span>
+</div>
+
+<!-- ===================== AI CHAT BUTTON ===================== -->
+<div class="ai-chat" id="aiChat" title="AI Assistant">
+  <i class="fa-solid fa-robot"></i>
+  <span class="ai-pulse"></span>
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<footer id="contact">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <div class="footer-logo">🍔 FoodZone</div>
+          <p>Fast, Fresh & Delicious. India's Premium Food Delivery Platform trusted by 50,000+ happy customers.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+            <li><a href="#offers">Offers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@foodzone.in</li>
+            <li><i class="fa-solid fa-location-dot"></i> Guntur, Andhra Pradesh</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 FoodZone Ultra Premium. All Rights Reserved. Made with ❤️ in India</p>
+    </div>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>

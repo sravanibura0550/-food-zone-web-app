@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FoodHub Premium Login</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="login.css">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- OVERLAY -->
+<div class="overlay"></div>
+
+<!-- FLOATING FOOD ICONS -->
+<div class="floating burger">🍔</div>
+<div class="floating pizza">🍕</div>
+<div class="floating fries">🍟</div>
+<div class="floating drink">🥤</div>
+
+<!-- LOGIN CARD -->
+<div class="login-card">
+
+    <!-- LOGO -->
+    <h1 class="logo">
+        Food<span>Hub</span>
+    </h1>
+
+    <p class="typing-text" id="typing"></p>
+
+    <!-- FOOD IMAGE -->
+    <img
+    src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200"
+    class="food-image"
+    alt="Food Image">
+
+    <!-- USERNAME -->
+    <div class="input-box">
+        <input
+        type="text"
+        id="username"
+        placeholder="Enter Username">
+        <i class="fa-solid fa-user"></i>
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="input-box">
+        <input
+        type="password"
+        id="password"
+        placeholder="Enter Password">
+
+        <i
+        class="fa-solid fa-eye"
+        id="eye"
+        onclick="togglePassword()"></i>
+    </div>
+
+    <!-- OPTIONS -->
+    <div class="options">
+
+        <label>
+            <input type="checkbox">
+            Remember Me
+        </label>
+
+        <a href="#">
+            Forgot Password?
+        </a>
+
+    </div>
+
+    <!-- LOGIN BUTTON -->
+    <button
+    class="login-btn"
+    onclick="login()">
+        Login
+    </button>
+
+    <!-- CLOCK -->
+    <div class="clock" id="clock"></div>
+
+    <!-- CUTE CHEF -->
+    <div class="chef-section">
+
+        <img
+        src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png"
+        class="chef-img"
+        alt="Chef">
+
+        <p>
+            Your Personal Chef 🍳
+        </p>
+
+    </div>
+
+</div>
+
+<!-- AI ASSISTANT BUTTON -->
+<div class="ai-button"
+onclick="openAssistant()">
+
+    <img
+    src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png"
+    alt="AI Assistant">
+
+</div>
+
+<!-- CHATBOT -->
+<div class="assistant-box"
+id="assistantBox">
+
+    <!-- HEADER -->
+    <div class="assistant-header">
+
+        <div class="assistant-title">
+
+            <img
+            src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png"
+            alt="Chef AI">
+
+            <span>Chef AI</span>
+
+        </div>
+
+        <button onclick="closeAssistant()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <!-- CHAT BODY -->
+    <div class="assistant-body"
+    id="chatBody">
+
+        <div class="bot-message">
+            👨‍🍳 Hello Buddy! Ask about menu, offers & delivery 🚀
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="assistant-footer">
+
+        <input
+        type="text"
+        id="userInput"
+        placeholder="Ask something...">
+
+        <button onclick="sendMessage()">
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+    </div>
+
+</div>
+
+<!-- SUCCESS POPUP -->
+<div class="popup"
+id="popup">
+    Login Successful ✅
+</div>
+
+<!-- JS -->
+<script src="login.js"></script>
+
+</body>
+</html>
